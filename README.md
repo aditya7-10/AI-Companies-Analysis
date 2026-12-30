@@ -30,10 +30,5 @@ Analyzed data from 944 AI companies using MySQL and Power BI to explore company 
 - Built interactive dashboards using Power BI.
 - Presented business insights through data visualization.
 
-## 📁 Project Files
-- `AI_Companies_Analysis.pbix` – Power BI dashboard
-- `Screenshot 2026-12-30 145217.png` – Dashboard Page 1
-- `Screenshot 2026-12-30 145241.png` – Dashboard Page 2
-
 ## ✅ Conclusion
 This project strengthened my skills in SQL, Power BI, data analysis, and business intelligence by transforming company data into meaningful visual insights.
