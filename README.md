@@ -19,10 +19,10 @@ Analyzed data from 944 AI companies using MySQL and Power BI to explore company 
 ## 📸 Dashboard Preview
 
 ### Page 1 – AI Companies Analysis
-![AI Companies Dashboard Page 1](Screenshot%202026-12-30%20145217.png)
+![AI Companies Dashboard Page 1](Page 1.png)
 
 ### Page 2 – AI Companies Analysis
-![AI Companies Dashboard Page 2](Screenshot%202026-12-30%20145241.png)
+![AI Companies Dashboard Page 2](Page 2.png)
 
 ## 💡 Key Learnings
 - Used SQL queries to analyze company data.
